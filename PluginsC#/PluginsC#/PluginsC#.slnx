@@ -1,4 +1,9 @@
 <Solution>
-  <Project Path="../CrossUpdatePlugin/CrossUpdatePlugin.csproj" />
-  <Project Path="PluginsC#.csproj" />
+  <Project Path="../Async_Task_Plugin/Async_Task_Plugin.csproj" Id="aed208f2-e45c-483c-bc24-5691dcfa6813" />
+  <Project Path="../CrossUpdatePlugin/CrossUpdatePlugin.csproj" Id="1ba90f98-1f13-4633-862c-1eec117da207" />
+  <Project Path="../Early_Bound_Classes/Early_Bound_Classes.csproj" Id="0e917436-143c-45d1-b9fa-b56cf1b7e7b9" />
+  <Project Path="../Pre_Validation_plugin/Pre_Validation_plugin.csproj" Id="d362d474-aaf2-44d3-9e8c-1a03ccda7bc7" />
+  <Project Path="../Rollup/Rollup.csproj" Id="ee97e02f-a41d-456b-9c54-f61ea003ac13" />
+  <Project Path="../UpdateLead_PreVal/UpdateLead_PreVal.csproj" Id="c564f287-19be-468a-b104-845255396638" />
+  <Project Path="PluginsC#.csproj" Id="d6c9c799-6710-4692-a8d6-8ba35742ab2c" />
 </Solution>
